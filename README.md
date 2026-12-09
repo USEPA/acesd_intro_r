@@ -1,3 +1,5 @@
+DEPRECATED - This repository has been archived and is no longer maintained. The code is provided for historical reference and may contain unpatched or unknown vulnerabilities. It should not be used in production systems.
+
 # Introduction to R
 
 This repository contains materials for an Introduction to R class. The materials were originally delivered as a one day workshop but are being amended to a one hour class format. Content and schedule listed below should be considered a work in progress and thus is likely to change.
